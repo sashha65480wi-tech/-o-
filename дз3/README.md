@@ -166,7 +166,7 @@ Connection: close
 | 400 | Bad Request | Некорректный запрос или путь |
 | 404 | Not Found | Файл отсутствует или расширение не разрешено |
 | 405 | Method Not Allowed | Использован метод, отличный от GET |
-<img width="1229" height="250" alt="image" src="https://github.com/user-attachments/assets/4b511d78-e752-46bb-88c3-1b9e4130a541" />
+<img width="1010" height="213" alt="image" src="https://github.com/user-attachments/assets/dc608c10-48e4-40d6-bcc4-073d45f89768" />
 <img width="624" height="152" alt="image" src="https://github.com/user-attachments/assets/2c292c31-6099-431d-a1b6-1c5080db99a7" />
 <img width="813" height="193" alt="image" src="https://github.com/user-attachments/assets/a088e515-47e6-41fe-a295-439fd1c6d1cb" />
 <img width="590" height="163" alt="image" src="https://github.com/user-attachments/assets/acf80bb1-e8b5-41e8-a031-c022ca850efd" />
