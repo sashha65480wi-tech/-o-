@@ -117,6 +117,8 @@ cmake --build build -j
 
 Заявка успешно отправлена на сервер.
 ```
+<img width="832" height="270" alt="image" src="https://github.com/user-attachments/assets/3f27bec3-78a5-44c5-8767-10e842ff0111" />
+
 
 ## Пример вывода сервера
 
@@ -133,6 +135,8 @@ cmake --build build -j
 ----------------------------------------
 Заявка записана в requests.log
 ```
+<img width="899" height="372" alt="image" src="https://github.com/user-attachments/assets/dd4fea1a-b342-499b-ae7e-afef8193ceac" />
+
 
 Дата и время в примере условные: при запуске выводится фактическое время компьютера.
 
