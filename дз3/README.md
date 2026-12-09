@@ -166,29 +166,10 @@ Connection: close
 | 400 | Bad Request | Некорректный запрос или путь |
 | 404 | Not Found | Файл отсутствует или расширение не разрешено |
 | 405 | Method Not Allowed | Использован метод, отличный от GET |
+<img width="1229" height="250" alt="image" src="https://github.com/user-attachments/assets/4b511d78-e752-46bb-88c3-1b9e4130a541" />
+<img width="624" height="152" alt="image" src="https://github.com/user-attachments/assets/2c292c31-6099-431d-a1b6-1c5080db99a7" />
+<img width="813" height="193" alt="image" src="https://github.com/user-attachments/assets/a088e515-47e6-41fe-a295-439fd1c6d1cb" />
+<img width="590" height="163" alt="image" src="https://github.com/user-attachments/assets/acf80bb1-e8b5-41e8-a031-c022ca850efd" />
 
-## 9. Скриншоты
 
-В папке `screenshots` находятся иллюстрации ожидаемого вывода команд сборки и проверки сервера. Это подготовленные примеры отображения терминала, а не снимки с компьютера пользователя. Перед сдачей рекомендуется запустить проект локально и при необходимости заменить их собственными скриншотами.
 
-## 10. Загрузка на GitHub
-
-1. Создайте новый публичный или приватный репозиторий на GitHub.
-2. Распакуйте архив проекта.
-3. Откройте терминал в папке `HttpTextServer`.
-4. Выполните команды:
-
-```bash
-git init
-git add .
-git commit -m "Add cross-platform HTTP text server"
-git branch -M main
-git remote add origin https://github.com/ВАШ_ЛОГИН/ИМЯ_РЕПОЗИТОРИЯ.git
-git push -u origin main
-```
-
-Вместо `ВАШ_ЛОГИН` и `ИМЯ_РЕПОЗИТОРИЯ` укажите адрес созданного репозитория.
-
-## 11. Итог
-
-В ходе работы реализован кроссплатформенный HTTP-сервер на C++17. Он принимает GET-запросы, определяет корневую директорию по расположению исполняемого файла, находит и отображает `.txt` и `.log` файлы, а при отсутствии файла отправляет клиенту `404 Not Found`. Проект собирается с помощью CMake и может быть открыт в Visual Studio 2022 или VS Code.
